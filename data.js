@@ -66,13 +66,64 @@ const DOCS = [
         <p>The fans make a sound at night like wind that never finishes arriving. You sleep through it. That frightens me more than the sound.</p>
         <p class="sign">Koko</p>
         <p class="by">Written by Daniel</p>
+      </div>
+      <div class="letter">
+        <p class="date">2042</p>
+        <p>Naserian,</p>
+        <p>You are eleven now, and yesterday you told me that your teacher says our valley is helping save the world. You explained that the machines take the bad air away so the ice in faraway places will stop melting.</p>
+        <p>I asked whether your teacher had ever seen the machines. You said she had only seen pictures.</p>
+        <p>There are fourteen cattle left in our family. Your grandfather once knew each animal by the shape of its horns. Now you can name all fourteen without looking. Your father says we should sell more before the next dry season. There is barely enough grass for the ones we have.</p>
+        <p>Last month, another fence appeared. The company says it needs more land to store carbon underground. I do not understand how something we cannot see can take up so much room.</p>
+        <p>You brought home a drawing of the valley, with blue machines and green trees. I asked where our cattle were. You said there was not enough space on the page.</p>
+        <p>I kept your drawing anyway.</p>
+        <p class="sign">Koko</p>
+        <p class="by">Written by Breanna</p>
+      </div>
+      <div class="letter">
+        <p class="date">2049</p>
+        <p>Naserian,</p>
+        <p>You are eighteen, and today you left for Nairobi.</p>
+        <p>Your mother cried after the bus disappeared. Your father did not, although he spent the afternoon repairing a gate that no longer leads anywhere.</p>
+        <p>You said you wanted to study engineering so that someone from our family might understand the machines well enough to question the people running them. I think that is a good reason to study anything.</p>
+        <p>The company announced another expansion and called it green growth. Your cousin applied for one of the new jobs, but they told him he needed experience operating the machines. He asked how to get experience when nobody from the village had been trained.</p>
+        <p>They told him to apply again next year.</p>
+        <p>More families have left. Some moved for work; others accepted compensation. They called it a fair price for the land. Yet the money was not enough to buy another place where cattle could graze.</p>
+        <p>You asked why we did not leave too.</p>
+        <p>I know where your grandfather is buried, where the cattle used to drink, and which hills turn red after the rain. I would not know how to put a price on any of it.</p>
+        <p>Study hard. And remember to eat.</p>
+        <p class="sign">Koko</p>
+        <p class="by">Written by Breanna</p>
+      </div>
+      <div class="letter">
+        <p class="date">2055</p>
+        <p>Naserian,</p>
+        <p>You are twenty-four now and know more about the machines than anyone in our family. You explained that companies far away pay for each tonne of carbon removed here. I asked whether they pay less when the machines stop working.</p>
+        <p>You said they are supposed to.</p>
+        <p>I asked who checks. You said an artificial intelligence system measures everything. The company even built a computer centre nearby to process the numbers. Apparently, those computers need plenty of electricity and water too.</p>
+        <p>Yesterday our electricity went out again, but the fans continued turning. The new pipes run toward the machines and computers, not our houses. We still line up for the water truck, and sometimes it arrives nearly empty.</p>
+        <p>You sent me an article about an oil company whose own scientists warned of warming many years ago. Later, its leaders helped people doubt what the scientists knew. I read that part twice. All those years they spent arguing about whether the fire was real, and now we must make room for the machines that will put it out.</p>
+        <p>You also sent a report saying temperatures are still rising. The machines may be removing carbon, you said, but people elsewhere continue putting more into the air.</p>
+        <p>I remembered how, when you were little, you cleaned your room while your brother kept throwing his toys onto the floor.</p>
+        <p>We sold our last three cattle this year. Your father still walks toward the old grazing field each morning.</p>
+        <p class="sign">Koko</p>
+        <p class="by">Written by Breanna</p>
+      </div>
+      <div class="letter">
+        <p class="date">2061</p>
+        <p>Naserian,</p>
+        <p>You are thirty, and tomorrow you will speak in court about the land where you were born.</p>
+        <p>You told me the lawyers have gathered photographs of empty water tanks, fences, and families who were made to leave. I am glad someone took photographs. So much of what we lost has left no evidence behind.</p>
+        <p>Your grandfather used to say that land remembers the people who live on it. I wonder what he would think of the fans standing where he kept his cattle. He would complain about the noise first.</p>
+        <p>You asked whether the court could make things right.</p>
+        <p>I do not know.</p>
+        <p>Even if the fences come down, the cattle will not return on their own. The families who left have built lives elsewhere. Some children here have never seen this valley without machines.</p>
+        <p>When the men with drones first came, they asked how many people lived here. Nobody asked what we wanted.</p>
+        <p>Tomorrow, they will have to listen.</p>
+        <p>Bring a jacket. You always forget how cold the mornings are.</p>
+        <p class="sign">Koko</p>
+        <p class="by">Written by Breanna</p>
       </div>`,
-    pending: { who: "breanna", items: [
-      "Daniel wrote 2031 and 2036. You write the next few letters, up to 2061.",
-      "Each letter, life gets a bit harder: fewer cows, less water, more fences.",
-      "Naserian grows up. What does she think of the DAC plants?",
-      "The last letter could be about the court case in 2061.",
-    ] },
+    pending: null,
   },
   {
     id: 2, title: "Texts Home", form: "Text messages", place: "A DAC plant, and home", dates: "2040", unlock: 2040,
