@@ -169,13 +169,39 @@ const DOCS = [
     at: [548, 500], cap: "The Court Case", sub: "in Arusha ↓", writers: ["hannah"], style: "Oral Argument",
     course: "Carbon credits pushing people off land, Peru (Week 10)",
     lede: "A lawyer stands up for the Maasai families against the companies.",
-    body: null,
-    pending: { who: "hannah", items: [
-      "Only the lawyer talks. We never hear the judges, just the lawyer answering them.",
-      "What did the families lose? Land, water, cows, homes.",
-      "The companies only paid for carbon removal so they could keep emitting.",
-      "The lawyer could say “this already happened”: in northern Kenya in 2025, and in Peru.",
-    ] },
+    body: `
+      <div class="letter">
+        <p class="date">Arusha, Tanzania · 2061</p>
+        <p>Your Honours, I stand before the court on this day to represent the Maasai families who have spent the past thirty years having to pay for a climate crisis they did not create.</p>
+        <p>In 2031, international corporations arrived in Kenya with a promise in mind. Communities were told that in the Rift Valley direct air capture would be a factor to help better the planet while also bringing employment opportunities, development of the overall economic state and modern infrastructure to the region. The government of Kenya welcomed foreign investment with open arms and many wealthy nations gave their recognition to this as they believed it was a major step to achieving net zero.</p>
+        <p>But I do ask the court to deeply consider who actually benefited from that promise.</p>
+        <p>Previously, the families I represent used the land to farm, raise cattle, and also for obtaining water. Now however, this land is largely taken up by industrial sites which are enclosed and have guards.</p>
+        <p>Your Honours, yes, compensation payments were made. Still, an important question about this process is raised. How does one measure the worth of land sustaining multiple generations? How does one offer compensation for the loss of a home and a whole way of life?</p>
+        <p>Particular pieces of documentation submitted in this case come from letters sent by a Maasai grandmother to her granddaughter. In these letters, she describes the erosion of available grazing territory and the struggles faced during construction expansion. According to company officials, the territories were considered unoccupied lands. Yet her letters describe dependence on these territories for many years.</p>
+        <p>Warnings came long before such projects were initiated. Court decisions in northern Kenya in 2025 questioned the establishment of conservancies on community owned lands without sufficient consultations. Such criticisms had also been voiced regarding carbon markets and Indigenous territories in Peru. Those cases offered opportunities to protect vulnerable communities against further risks. Instead, however, expansion did occur.</p>
+        <p>No, Your Honour, our objection is not to the potential dangers of direct air capture technology itself. Instead, the case rests on how that technology was used.</p>
+        <p>The defendants’ companies maintain that their power stations ran on clean energy drawn from geothermal sources. However, simply using clean energy does not mean that they have not harmed the environment. Their operation consumed large amounts of electrical power. Carbon capture and industry strained the area’s water supply, while nearby data centres competed with them for the resource.</p>
+        <p>We have submitted to the court specific text messages from a former plant worker where the messages clearly state the conditions experienced by employees and surrounding communities. While international technology companies continued to grow their operations, local families struggled to access affordable electricity and sufficient water.</p>
+        <p>The companies refer to this as sustainable development. My clients experienced something completely opposite from that.</p>
+        <p>Moving on I will now address the carbon verification records.</p>
+        <p>Based on calculations provided by the defendants, the facilities in the valley capture five hundred million tonnes of carbon dioxide each year. However, according to documentation submitted in this case, the defendant company asked their artificial intelligence system, responsible for tracking carbon removal, to alter its readings.</p>
+        <p>Purchase and trade of carbon credits allowed these companies to present themselves as environmentally responsible despite maintaining high emission levels. Technology offered ways to shield profit against climate change instead of addressing its sources.</p>
+        <p>Companies are once again prioritising economic interests over the facts. Records from the late twentieth century confirm that firms in the fossil fuel industry knew about global warming threats but avoided taking effective measures against them.</p>
+        <p>Nearly a century later, we are here confronting a similar pattern.</p>
+        <p>Scientific documentation provided by Greenland indicates that melting continues regardless of promises regarding carbon capture. Despite removing some CO2, the technology failed to address ongoing global emissions adequately. Such evidence calls into question the balance between optimistic claims and environmental realities.</p>
+        <p>Your Honour, one should note that climate change has never been solely a matter of technology. Its emergence has been shaped by choices concerning economic development, politics, and whose priorities structured society. Similarly, carbon capture’s deployment fits this pattern.</p>
+        <p>My clients are asking for reparations. They are not requesting charity, a new development loan, or indefinite corporate commitments. They want restitution of their lands, compensation for lost economic opportunities, safe drinking water, and community involvement in decisions that impact them.</p>
+        <p>We also are requesting independent verification of carbon removal and the suspension of operations that violate community rights.</p>
+        <p>I acknowledge that a ruling in our favour would not reverse climate change. It would not restore the exhausted natural resources or revive everyone to the condition before the environmental damage. Should we win this case before this court, the defendant may appeal again, potentially extending this struggle across many years for my clients.</p>
+        <p>But that does not make this case any less necessary.</p>
+        <p>For the past thirty years, corporations have evaluated their performance using measures of tonnes of carbon emitted, financial gains, and credentials for environmentally responsible conduct.</p>
+        <p>Today, I ask this court to measure their success in a different way.</p>
+        <p>Consider this case based on the homes destroyed, the cattle unable to be fed, the displaced family members, and the future opportunities denied by this disaster.</p>
+        <p>However, a plan that prioritises addressing climate change at the expense of disadvantaged populations fails to achieve justice for them.</p>
+        <p>Thank you, Your Honours.</p>
+        <p class="by">Written by Hannah</p>
+      </div>`,
+    pending: null,
   },
 ];
 
@@ -272,6 +298,7 @@ const RESEARCH = `
     <li>Malm, A. (2013). The origins of fossil capital: From water to steam in the British cotton industry. <em>Historical Materialism, 21</em>(1), 15–68.</li>
     <li>Microsoft. (2024, May 22). <em>Microsoft and G42 announce $1 billion comprehensive digital ecosystem initiative for Kenya</em>.</li>
     <li>Mongabay. (2023, March). Carbon credits from award-winning Kenyan offset suspended by Verra.</li>
+    <li>Mongabay. (2025, May). Kenyan soil carbon project suspended for a second time.</li>
     <li>Morice, C. P., et al. (2021). The HadCRUT5 data set. <em>Journal of Geophysical Research: Atmospheres, 126</em>(3).</li>
     <li>Nacpil, L. (2024, September 21). Why the Global South is owed $5 trillion in climate reparations. <em>The Friday Times</em>.</li>
     <li>Ren, S., &amp; Wierman, A. (2024). The uneven distribution of AI’s environmental impacts. <em>Harvard Business Review</em>.</li>
