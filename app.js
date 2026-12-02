@@ -263,7 +263,7 @@
     const tag = $("#dTag");
     tag.textContent = ev.real ? `real · ${ev.y}` : `imagined · ${ev.y}`;
     tag.classList.toggle("imagined", !ev.real);
-    $("#dSrc").textContent = ev.src ? `Source: ${ev.src}` : "";
+    $("#dSrc").textContent = (ev.src ? `Source: ${ev.src}` : "") + (ev.wk ? `${ev.src ? "  ·  " : ""}Course: ${ev.wk}` : "");
     const ids = ev.docs || (ev.doc ? [ev.doc] : []);
     const acts = $("#dActions");
     acts.innerHTML = ids.map((id) => `<button class="read" data-read="${id}">Read Story ${id} ▸</button>`).join("")
@@ -331,6 +331,7 @@
     if (Y < d.unlock) {
       return head + `<div class="slot"><span class="stamp">LOCKED UNTIL ${d.unlock}</span><p>This story hasn’t happened yet in ${Y}. Move the timeline forward to reach it.</p><button class="begin" data-jump="${d.unlock}">Go to ${d.unlock}</button></div>`;
     }
+    const readings = d.readings ? `<div class="readings"><h3>${d.body ? "Course readings in this story" : "Course readings to use"}</h3><ul>${d.readings.map((r) => `<li><span class="wk">${r.wk}</span><b>${r.ref}</b><span>${r.how}</span></li>`).join("")}</ul></div>` : "";
     let html = head + (d.body || "");
     if (d.pending) {
       const p = PEOPLE[d.pending.who];
@@ -341,7 +342,7 @@
         <p>About 500–800 words. Send to Daniel by Thursday, Dec. 3.</p>
       </div>`;
     }
-    return html;
+    return html + readings;
   }
   function openDoc(id) { const d = DOCS.find((x) => x.id === id); if (d) openSheet(docHTML(d), "doc-" + id); }
 

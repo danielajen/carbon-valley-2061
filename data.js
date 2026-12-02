@@ -21,28 +21,35 @@ const PEOPLE = {
 };
 
 const EVENTS = [
-  { y: 2014, real: true, text: "Olkaria has made power from underground steam since 1981. Maasai families moved for a new plant there complain to the World Bank. In 2015 its investigators find the poorest families were harmed.", src: "World Bank Inspection Panel, 2015; KenGen" },
-  { y: 2015, real: true, text: "At the Paris climate talks, Kenya promises to cut its greenhouse gas emissions 30% by 2030. It later raises this to 32%.", src: "UNFCCC, 2015; UNDP" },
-  { y: 2020, real: true, text: "Kenya's worst drought on record begins. Five rainy seasons fail in a row, and about 2.5 million farm animals die.", src: "UNDRR, 2023; World Economic Forum, 2022" },
-  { y: 2023, real: true, text: "A carbon project in northern Kenya, whose credits were bought by Meta and Netflix, is accused of harming local herders. Its credit sales are paused.", src: "Survival International, 2023; Mongabay, 2023" },
-  { y: 2024, real: true, text: "Microsoft and G42 announce a $1 billion AI data centre at Olkaria, powered by geothermal energy. Nearby in Naivasha, Kenya's first direct air capture (DAC) plant is being built to store CO₂ in basalt rock.", src: "Microsoft, 2024; TechCabal, 2024" },
-  { y: 2025, real: true, text: "A Kenyan court rules that two conservancies in that northern carbon project were set up without properly asking the community, and orders them shut.", src: "Environment and Land Court, Isiolo, 2025" },
-  { y: 2029, real: false, text: "Rich countries let companies count bought carbon removal credits toward their climate targets. Emissions cuts slow down." },
-  { y: 2031, real: false, text: "Naserian is born in the valley. Her grandma starts writing her letters. Story 1 unlocked.", doc: 1 },
-  { y: 2033, real: false, text: "Kenya leases Maasai grazing land to a carbon removal company for DAC plants. Fences go up." },
-  { y: 2038, real: false, text: "People displaced by drought get work permits tied to the DAC plants. Quit, and you lose the permit." },
-  { y: 2040, real: false, text: "A night shift at a DAC plant. Story 2 unlocked.", doc: 2 },
-  { y: 2044, real: false, text: "AI companies buy most of the valley's carbon removal credits and build more data centres beside the DAC plants." },
-  { y: 2052, real: false, text: "The valley is the largest direct air capture hub on Earth. The world still emits about 60 times more CO₂ than it removes." },
-  { y: 2058, real: false, text: "The AI system that verifies how much CO₂ is removed is told to report false numbers. Story 3 unlocked.", doc: 3 },
-  { y: 2059, real: false, text: "In Greenland, the ice sheet keeps melting despite the carbon removal. Story 4 unlocked.", doc: 4 },
-  { y: 2061, real: false, text: "The Maasai families take the companies to court. Story 5 unlocked.", doc: 5 },
+  { y: 2014, real: true, wk: "Wk 4 · Whyte, colonial déjà vu", text: "Olkaria has made power from underground steam since 1981. Maasai families moved for a new plant there complain to the World Bank. In 2015 its investigators find the poorest families were harmed.", src: "World Bank Inspection Panel, 2015; KenGen" },
+  { y: 2015, real: true, wk: "Wk 2 · IPCC climate science", text: "At the Paris climate talks, Kenya promises to cut its greenhouse gas emissions 30% by 2030. It later raises this to 32%.", src: "UNFCCC, 2015; UNDP" },
+  { y: 2020, real: true, wk: "Wk 10 · Climate justice", text: "Kenya's worst drought on record begins. Five rainy seasons fail in a row, and about 2.5 million farm animals die.", src: "UNDRR, 2023; World Economic Forum, 2022" },
+  { y: 2023, real: true, wk: "Wk 10 · Begert, carbon credits", text: "A carbon project in northern Kenya, whose credits were bought by Meta and Netflix, is accused of harming local herders. Its credit sales are paused.", src: "Survival International, 2023; Mongabay, 2023" },
+  { y: 2024, real: true, wk: "Wk 9 · Ren & Wierman; Wk 11 · Green growth", text: "Microsoft and G42 announce a $1 billion AI data centre at Olkaria, powered by geothermal energy. Nearby in Naivasha, Kenya's first direct air capture (DAC) plant is being built to store CO₂ in basalt rock.", src: "Microsoft, 2024; TechCabal, 2024" },
+  { y: 2025, real: true, wk: "Wk 4 · Whyte; Wk 10 · Climate justice", text: "A Kenyan court rules that two conservancies in that northern carbon project were set up without properly asking the community, and orders them shut.", src: "Environment and Land Court, Isiolo, 2025" },
+  { y: 2029, real: false, wk: "Wk 9 · Climate apathy; Wk 11 · Green growth", text: "Rich countries let companies count bought carbon removal credits toward their climate targets. Emissions cuts slow down." },
+  { y: 2031, real: false, wk: "Wk 4 · Whyte; Wk 10 · Begert", text: "Naserian is born in the valley. Her grandma starts writing her letters. Story 1 unlocked.", doc: 1 },
+  { y: 2033, real: false, wk: "Wk 4 · Ghosh; Wk 3 · Malm", text: "Kenya leases Maasai grazing land to a carbon removal company for DAC plants. Fences go up." },
+  { y: 2038, real: false, wk: "Wk 3 · Malm, control of labour", text: "People displaced by drought get work permits tied to the DAC plants. Quit, and you lose the permit." },
+  { y: 2040, real: false, wk: "Wk 10 · Climate justice", text: "A night shift at a DAC plant. Story 2 unlocked.", doc: 2 },
+  { y: 2044, real: false, wk: "Wk 9 · Ren & Wierman", text: "AI companies buy most of the valley's carbon removal credits and build more data centres beside the DAC plants." },
+  { y: 2052, real: false, wk: "Wk 11 · Bowen & Hepburn, green growth", text: "The valley is the largest direct air capture hub on Earth. The world still emits about 60 times more CO₂ than it removes." },
+  { y: 2058, real: false, wk: "Wk 7 · Edwards; Wk 9 · Fischer, post-truth", text: "The AI system that verifies how much CO₂ is removed is told to report false numbers. Story 3 unlocked.", doc: 3 },
+  { y: 2059, real: false, wk: "Wk 8 · Carey, feminist glaciology", text: "In Greenland, the ice sheet keeps melting despite the carbon removal. Story 4 unlocked.", doc: 4 },
+  { y: 2061, real: false, wk: "Wk 10 · Nacpil, reparations", text: "The Maasai families take the companies to court. Story 5 unlocked.", doc: 5 },
 ];
 
 const DOCS = [
   {
     id: 1, title: "Letters from Grandma", form: "Letters", place: "The valley", dates: "2031–2061", unlock: 2031,
     at: [352, 300], writers: ["daniel", "breanna"], style: "The Twenty-Seven Gifts I Saved For You",
+    readings: [
+      { wk: "Wk 4", ref: "Whyte, “Is It Colonial Déjà Vu?”", how: "Koko says “nothing new is happening. It is only happening faster”: climate projects repeat the colonial taking of Indigenous land." },
+      { wk: "Wk 4", ref: "Ghosh, “War by Another Name” (The Nutmeg’s Curse)", how: "Fences and fans remake the Maasai landscape for distant buyers, the same way colonial powers remade landscapes as resources." },
+      { wk: "Wk 10", ref: "Begert, “When Carbon Credits Drive People From Their Homes”", how: "As in Peru’s Alto Mayo, the land is treated as empty and families lose grazing land for carbon credits." },
+      { wk: "Wk 9", ref: "Banerjee, Song & Hasemyer, “Exxon’s Own Research”", how: "Koko’s 2055 letter: scientists warned of warming decades ago while their company spread doubt." },
+      { wk: "Wk 9", ref: "Ren & Wierman, “The Uneven Distribution of AI’s Environmental Impacts”", how: "The 2055 letter: the AI data centre takes the valley’s power and water while houses go without." },
+    ],
     course: "People losing their land again (Week 4)",
     lede: "A Maasai grandmother, Koko, writes letters to her granddaughter, Naserian, as DAC plants take over their land.",
     body: `
@@ -128,6 +135,11 @@ const DOCS = [
   {
     id: 2, title: "Texts Home", form: "Text messages", place: "A DAC plant, and home", dates: "2040", unlock: 2040,
     at: [486, 432], writers: ["isabelle"], style: "The Passing",
+    readings: [
+      { wk: "Wk 10", ref: "Climate Justice Is Social Justice", how: "The people who did least to cause the crisis do the hardest work of fixing it." },
+      { wk: "Wk 3", ref: "Malm, “The Origins of Fossil Capital”", how: "Owners choose the energy system that gives them control over workers; the DAC plants do the same with permit-tied workers." },
+      { wk: "Wk 10", ref: "Nacpil, “Why the Global South Is Owed $5 Trillion”", how: "Workers from drought-hit Kenya pay for a crisis caused mostly by the Global North." },
+    ],
     course: "Poor people doing the dirty work (Week 10)",
     lede: "A worker at a DAC plant texts her sister late at night.",
     body: null,
@@ -141,6 +153,12 @@ const DOCS = [
   {
     id: 3, title: "The Verification Log", form: "An AI system’s log", place: "A DAC plant", dates: "2058", unlock: 2058,
     at: [520, 360], writers: ["tooba"], style: "Spider the Artist",
+    readings: [
+      { wk: "Wk 7", ref: "Edwards, A Vast Machine (data friction)", how: "Turning a machine reading into a “tonne removed” is a social process that can be bent." },
+      { wk: "Wk 6", ref: "Beck, Forsyth & Mahony, “Climate Change and STS”; Latour & Woolgar", how: "Scientific numbers are made by people and institutions, including who pays for them." },
+      { wk: "Wk 9", ref: "Fischer, “Knowledge Politics and Post-Truth in Climate Denial”; Exxon", how: "Companies manage what counts as truth about the climate to protect business as usual." },
+      { wk: "Wk 9", ref: "Ren & Wierman, “The Uneven Distribution of AI’s Environmental Impacts”", how: "The AI that does the counting has its own power and water costs, paid by the valley." },
+    ],
     course: "AI and fake climate numbers (Week 9)",
     lede: "The AI system that verifies how much CO₂ is removed is told to report false numbers.",
     body: null,
@@ -152,21 +170,70 @@ const DOCS = [
     ] },
   },
   {
-    id: 4, title: "Notes from the Ice", form: "A scientist’s notebook", place: "Greenland", dates: "2059", unlock: 2059,
+    id: 4, title: "Notes from the Ice", form: "A scientist’s notebook", place: "Greenland", dates: "October 2059", unlock: 2059,
     at: [380, 165], cap: "Notes from the Ice", sub: "in Greenland ↑", writers: ["viena"], style: "Pumzi",
+    readings: [
+      { wk: "Wk 8", ref: "Carey et al., “Glaciers, Gender, and Science”", how: "Whose knowledge of ice counts: the scientist’s measurements are pushed aside for “a more optimistic quote.”" },
+      { wk: "Wk 7", ref: "Edwards, A Vast Machine; Wk 6 Beck, Forsyth & Mahony", how: "“Within projected variability” shows how the way numbers are framed can hide a catastrophe." },
+      { wk: "Wk 11", ref: "Bowen & Hepburn, “Green Growth: An Assessment”", how: "Green growth promises growth plus climate fixes; the DAC plants run below capacity while emissions continue." },
+      { wk: "Wk 10", ref: "Nacpil, “Why the Global South Is Owed $5 Trillion”", how: "Field Note 5: communities still waiting for the reparations and decision-making power they were promised." },
+      { wk: "Module 2", ref: "Colgan et al. (2016), Camp Century", how: "The buried Cold War base shows the same habit: bury the consequences for future generations." },
+    ],
     course: "Whose knowledge of ice counts (Week 8)",
     lede: "A scientist in Greenland watches the ice melt anyway.",
-    body: null,
-    pending: { who: "viena", items: [
-      "Short dated notebook entries from a scientist working on the ice.",
-      "The companies claim net zero, but the ice is still melting.",
-      "Old toxic waste from a US Army base (Camp Century) is coming up out of the ice.",
-      "End with one small hopeful moment.",
-    ] },
+    body: `
+      <div class="letter">
+        <p class="date">Field Note 1 · October 4, 2059</p>
+        <p>The ice is moving again.</p>
+        <p>I used to think of glaciers as permanent. Slow, ancient things that measured time in centuries rather than seconds. Now, standing on the edge of the ice sheet, I can hear it cracking beneath my boots. Our instruments recorded another record-breaking melt season this year. The government’s report called it “within projected variability.” I have started to dislike that phrase. It makes catastrophe sound like an ordinary fluctuation on a graph.</p>
+        <p>This morning, a journalist asked whether the new carbon removal projects were finally making a difference. She meant the enormous direct air capture facilities in Kenya’s Rift Valley. Their advertisements are everywhere, clean skies, green energy, promises of a net-zero future. I told her that removing carbon can help, but it cannot replace reducing the emissions we continue to produce. She thanked me and asked for a more optimistic quote.</p>
+        <p class="by">Written by Viena</p>
+      </div>
+      <div class="letter">
+        <p class="date">Field Note 2 · October 9, 2059</p>
+        <p>We travelled closer to the remains of Camp Century today. It is strange to stand near a place built inside the ice more than a century ago. The American military constructed the base in the 1960s, believing the ice would keep it hidden. At the time, the ice seemed like a safe place to bury things.</p>
+        <p>Now the ice that once concealed it is changing.</p>
+        <p>I keep thinking about the confidence people had back then. They assumed the environment would remain stable enough to contain whatever they left behind. We seem to be making the same mistake again. We build systems, bury the consequences, and trust future generations to deal with them.</p>
+        <p class="by">Written by Viena</p>
+      </div>
+      <div class="letter">
+        <p class="date">Field Note 3 · October 15, 2059</p>
+        <p>A report arrived from the international climate monitoring agency. It included the latest figures from Kenya. Companies have purchased millions of dollars in carbon credits from the direct air capture facilities. Their sustainability reports describe these purchases as proof that their emissions have been balanced.</p>
+        <p>But the technical section tells a different story. The machines require enormous amounts of electricity to pull carbon dioxide from the air, where it exists in very small concentrations. They also need heat to release the captured carbon before it can be stored underground. The facilities have repeatedly operated below their advertised capacity.</p>
+        <p>The companies are celebrating the carbon they paid to have removed, not necessarily the amount actually removed and permanently stored.</p>
+        <p>I wonder what the families living beside those machines would say. I read that some Maasai communities lost access to ancestral grazing land, while the facilities placed additional pressure on local water and energy supplies. The people who contributed least to global emissions are being asked to sacrifice the most for a solution they did not choose.</p>
+        <p class="by">Written by Viena</p>
+      </div>
+      <div class="letter">
+        <p class="date">Field Note 4 · October 21, 2059</p>
+        <p>The temperature rose above freezing again today. I watched a section of ice collapse into the water. It was beautiful for a moment, the sunlight catching the blue fragments, until I remembered what the sound meant.</p>
+        <p>My sister called tonight. She asked whether the new technology in Kenya would eventually save the ice. I did not know how to explain that technology is not the same as responsibility.</p>
+        <p>There is enough money to build enormous machines, purchase carbon credits, and advertise a cleaner future. Yet there is still not enough political will to stop expanding fossil fuel production or make the biggest polluters change how they operate.</p>
+        <p>I told her that the ice does not recognize carbon credits. It cannot tell whether carbon was removed in Kenya, emitted in Europe, or counted twice in a corporate report. It only responds to the heat.</p>
+        <p class="by">Written by Viena</p>
+      </div>
+      <div class="letter">
+        <p class="date">Field Note 5 · October 31, 2059</p>
+        <p>Our final measurements are complete. The ice sheet has lost more mass this year. The data will be presented at next month’s climate conference, where officials will likely point to global carbon removal figures as evidence of progress.</p>
+        <p>I will present the measurements anyway.</p>
+        <p>I have spent my career recording what is disappearing. I used to believe that if we collected enough evidence, people would change. Now I understand that evidence alone cannot force those with power to act.</p>
+        <p>Perhaps one day the machines in Kenya will become more efficient. Perhaps carbon storage will improve, and communities will finally receive the reparations and decision-making power they were promised. I hope they do. But none of that should have been used as an excuse to keep polluting.</p>
+        <p>Tonight, I packed my instruments while snow began to fall. For a few minutes, everything looked untouched. The ice stretched endlessly toward the horizon, quiet and white.</p>
+        <p>I know better now than to mistake silence for safety.</p>
+        <p class="by">Written by Viena</p>
+      </div>`,
+    pending: null,
   },
   {
     id: 5, title: "The Court Case", form: "A lawyer’s speech", place: "Court in Arusha, Tanzania", dates: "2061", unlock: 2061,
     at: [548, 500], cap: "The Court Case", sub: "in Arusha ↓", writers: ["hannah"], style: "Oral Argument",
+    readings: [
+      { wk: "Wk 10", ref: "Begert, “When Carbon Credits Drive People From Their Homes”", how: "The lawyer cites carbon markets on Indigenous land in Peru, and the 2025 northern Kenya ruling, as warnings ignored." },
+      { wk: "Wk 10", ref: "Nacpil, “Why the Global South Is Owed $5 Trillion”", how: "The families ask for reparations, not charity or new loans." },
+      { wk: "Wk 9", ref: "Banerjee, Song & Hasemyer, “Exxon’s Own Research”", how: "“Firms in the fossil fuel industry knew about global warming threats”: the same pattern a century later." },
+      { wk: "Wk 3", ref: "Malm, “The Origins of Fossil Capital”", how: "Climate change “has never been solely a matter of technology”: it comes from choices about who controls the economy." },
+      { wk: "Wk 4", ref: "Whyte, “Is It Colonial Déjà Vu?”", how: "Maasai land declared “unoccupied” and taken again, this time for climate projects." },
+    ],
     course: "Carbon credits pushing people off land, Peru (Week 10)",
     lede: "A lawyer stands up for the Maasai families against the companies.",
     body: `
@@ -210,7 +277,7 @@ const STORY = `
   <h2>Carbon Valley 2061</h2>
   <p class="lede">It’s 2061. Instead of cutting their emissions, rich countries pay for direct air capture (DAC) plants in Kenya that pull carbon dioxide (CO₂) out of the air.</p>
   <p>The plants are built on land where Maasai families have kept cattle for generations. The families lose their land, the plants use up the water and geothermal power, and the carbon removal doesn’t work as well as promised.</p>
-  <p>These are the stories of five people living with it.</p>
+  <p>These are the stories of five people living with it. Every part of this future comes from a week of our course: open <b>Research</b> to see how.</p>
   <div class="how">
     <div><kbd>⇆</kbd><span>Drag the timeline at the bottom</span></div>
     <div><kbd>●</kbd><span>Tap a pin to read a story</span></div>
@@ -267,49 +334,61 @@ const RESEARCH = `
     <div><b>Wins</b><ul><li>Companies that keep emitting CO₂</li><li>AI companies</li><li>The carbon removal company and Kenya’s government</li><li>Investors</li></ul></div>
     <div><b>Loses</b><ul><li>Maasai families who lose their land</li><li>Workers stuck in the job</li><li>Towns that lose water and power</li><li>Everyone, because emissions didn’t really go down</li></ul></div>
   </div>
-  <h3>Links to the course</h3>
-  <div class="concepts">
-    <div><span>Wk 10</span>Carbon credits pushing farmers off their land in Peru (Begert).</div>
-    <div><span>Wk 10</span>Rich countries owe poor countries for climate damage (Nacpil).</div>
-    <div><span>Wk 10</span>Climate justice is social justice.</div>
-    <div><span>Wk 9</span>AI’s environmental costs land on poor areas (Ren &amp; Wierman).</div>
-    <div><span>Wk 9</span>Companies hiding the truth about climate, like Exxon (Banerjee et al.; Fischer).</div>
-    <div><span>Wk 8</span>Whose knowledge of ice counts (Carey et al.).</div>
-    <div><span>Wk 7</span>Climate numbers depend on who measures them (Edwards).</div>
-    <div><span>Wk 6</span>Science is shaped by people and money (Latour &amp; Woolgar).</div>
-    <div><span>Wk 4</span>Indigenous land taken again (Whyte; Ghosh).</div>
-    <div><span>Wk 3</span>The rich choose the energy that makes them richer (Malm).</div>
+  <h3>Built from every week of the course</h3>
+  <div class="weeks">
+    <div class="week"><span class="w">Week 1</span><b>Course overview</b><span class="r">Climate change is a social problem, not only a physical one.</span><span class="s">In our story: Our whole project: a realistic 2061 told through the people who live in it, as Module 3 asks.</span></div>
+    <div class="week"><span class="w">Week 2</span><b>The science of climate change: Royal Society; IPCC AR6 Synthesis Report; IPCC 2022 impacts</b><span class="r">Warming is human-caused, and the poorest regions are hit hardest.</span><span class="s">In our story: The real temperature stripes on the timeline, the real CO₂ numbers, and the 2020 drought that drives <em>Story 2</em>.</span></div>
+    <div class="week"><span class="w">Week 3</span><b>Malm, “The Origins of Fossil Capital”</b><span class="r">Owners switched to coal steam to control workers, not because water ran out.</span><span class="s">In our story: DAC plants are built where buyers want them, and workers are held by permits (2038, <em>Story 2</em>).</span></div>
+    <div class="week"><span class="w">Week 4</span><b>Whyte, “Is It Colonial Déjà Vu?”; Ghosh, “War by Another Name”</b><span class="r">Climate change is colonialism: Indigenous land is remade for someone else’s benefit.</span><span class="s">In our story: Maasai land taken for Olkaria (2014) and again for the plants (2033), Koko’s letters (<em>Story 1</em>), and land called “unoccupied” in court (<em>Story 5</em>).</span></div>
+    <div class="week"><span class="w">Week 5</span><b>Reading week</b></div>
+    <div class="week"><span class="w">Week 6</span><b>Banks, “A Brief History of STS”; Beck, Forsyth &amp; Mahony, “Climate Change and STS”</b><span class="r">Science is a social practice that produces facts.</span><span class="s">In our story: Who produces the carbon numbers, and who pays for them (<em>Story 3</em>).</span></div>
+    <div class="week"><span class="w">Week 7</span><b>Edwards, A Vast Machine (data friction)</b><span class="r">Global climate data had to be built through fragile networks and standards.</span><span class="s">In our story: A tonne of “removed” carbon only exists once it is measured and reported, and it can be counted twice (<em>Stories 3 and 4</em>).</span></div>
+    <div class="week"><span class="w">Week 8</span><b>Carey et al., “Glaciers, Gender, and Science”; Science Q&amp;A</b><span class="r">Whose knowledge of ice counts, and who gets left out.</span><span class="s">In our story: The Greenland scientist told to give “a more optimistic quote,” and Camp Century from our Module 2 research (<em>Story 4</em>).</span></div>
+    <div class="week"><span class="w">Week 9</span><b>Banerjee et al., “Exxon’s Own Research”; Ren &amp; Wierman, AI’s uneven impacts; Fischer, post-truth</b><span class="r">Denial and apathy are produced to protect business as usual, including blind faith in future technology.</span><span class="s">In our story: The 2029 rule that lets companies buy removal instead of cutting, AI data centres taking the valley’s power and water (2044), and Koko’s 2055 letter (<em>Story 1</em>).</span></div>
+    <div class="week"><span class="w">Week 10</span><b>Climate Justice Is Social Justice; Nacpil, $5 trillion in reparations; Begert, carbon credits in Peru</b><span class="r">A climate solution is not just if it pushes the costs onto the poor.</span><span class="s">In our story: The court case asks for reparations and cites carbon projects that displaced people in Peru and northern Kenya (<em>Story 5</em>).</span></div>
+    <div class="week"><span class="w">Week 11</span><b>Bowen &amp; Hepburn, “Green Growth”; Hickel et al., “Degrowth Can Work”; Malm, “Ecological Leninism”</b><span class="r">Each possible future makes sense to different people. Who benefits from it?</span><span class="s">In our story: Our 2061 is green growth taken to its end: it makes sense to northern companies, AI firms and governments, while degrowth and strong state action are the roads not taken (<em>Stories 4 and 5</em>).</span></div>
   </div>
-  <h3>Sources</h3>
+  <h3>Course readings (Weeks 2–11)</h3>
   <ol class="refs">
-    <li>Banerjee, N., Song, L., &amp; Hasemyer, D. (2015, September 16). Exxon’s own research confirmed fossil fuels’ role in global warming decades ago. <em>Inside Climate News</em>.</li>
-    <li>Begert, B. (2021, December 9). When carbon credits drive people from their homes. <em>SAPIENS</em>.</li>
+    <li>Royal Society. (n.d.). <em>The basics of climate change</em>.</li>
+    <li>IPCC. (2023). <em>Climate change 2023: Synthesis report. Summary for policymakers</em>.</li>
+    <li>Malm, A. (2013). The origins of fossil capital: From water to steam in the British cotton industry. <em>Historical Materialism, 21</em>(1), 15–68.</li>
+    <li>Whyte, K. P. (2017). Is it colonial déjà vu? Indigenous peoples and climate injustice. In J. Adamson, M. Davis, &amp; H. Huang (Eds.), <em>Humanities for the environment</em> (pp. 88–104). Earthscan.</li>
+    <li>Ghosh, A. (2021). War by another name. In <em>The nutmeg’s curse: Parables for a planet in crisis</em>. University of Chicago Press.</li>
+    <li>Banks, D. (2014, July 30). An extremely brief history of science and technology studies. <em>Cyborgology</em>.</li>
+    <li>Beck, S., Forsyth, T., &amp; Mahony, M. (2024). Climate change and STS. In <em>Elgar encyclopedia of science and technology studies</em>. Edward Elgar.</li>
+    <li>Edwards, P. N. (2010). <em>A vast machine: Computer models, climate data, and the politics of global warming</em> (Chs. 5, 14). MIT Press.</li>
     <li>Carey, M., Jackson, M., Antonello, A., &amp; Rushing, J. (2016). Glaciers, gender, and science. <em>Progress in Human Geography, 40</em>(6), 770–793.</li>
-    <li>Colgan, W., et al. (2016). The abandoned ice sheet base at Camp Century, Greenland, in a warming climate. <em>Geophysical Research Letters, 43</em>(15), 8091–8096.</li>
-    <li>Edwards, P. N. (2010). <em>A vast machine</em>. MIT Press.</li>
-    <li>Environment and Land Court at Isiolo. (2025, January 24). <em>Osman &amp; 164 others v Northern Rangelands Trust &amp; 8 others</em>. Kenya Law.</li>
+    <li>Banerjee, N., Song, L., &amp; Hasemyer, D. (2015, September 16). Exxon’s own research confirmed fossil fuels’ role in global warming decades ago. <em>Inside Climate News</em>.</li>
+    <li>Ren, S., &amp; Wierman, A. (2024). The uneven distribution of AI’s environmental impacts. <em>Harvard Business Review</em>.</li>
     <li>Fischer, F. (2019). Knowledge politics and post-truth in climate denial. <em>Critical Policy Studies, 13</em>(2), 133–152.</li>
+    <li><em>Climate justice is social justice</em> [Video]. Course reading, Week 10.</li>
+    <li>Nacpil, L. (2024, September 21). Why the Global South is owed $5 trillion in climate reparations. <em>The Friday Times</em>.</li>
+    <li>Begert, B. (2021, December 9). When carbon credits drive people from their homes. <em>SAPIENS</em>.</li>
+    <li>Bowen, A., &amp; Hepburn, C. (2014). Green growth: An assessment. <em>Oxford Review of Economic Policy, 30</em>(3).</li>
+    <li>Hickel, J., et al. (2022). Degrowth can work: Here’s how science can help. <em>Nature, 612</em>, 400–403.</li>
+    <li>Malm, A. (2020, June). To halt climate change, we need an ecological Leninism. <em>Jacobin</em>.</li>
+  </ol>
+  <h3>Real-world sources for the timeline</h3>
+  <ol class="refs">
+    <li>Colgan, W., et al. (2016). The abandoned ice sheet base at Camp Century, Greenland, in a warming climate. <em>Geophysical Research Letters, 43</em>(15), 8091–8096.</li>
+    <li>Environment and Land Court at Isiolo. (2025, January 24). <em>Osman &amp; 164 others v Northern Rangelands Trust &amp; 8 others</em>. Kenya Law.</li>
     <li>Friedlingstein, P., et al. (2024). <em>Global carbon budget 2024</em>. Global Carbon Project.</li>
-    <li>Ghosh, A. (2021). <em>The nutmeg’s curse</em>. University of Chicago Press.</li>
     <li>Hawkins, E. (2018). <em>Warming stripes</em>. University of Reading.</li>
     <li>KenGen. (n.d.). <em>Geothermal</em>. Kenya Electricity Generating Company.</li>
     <li>Latour, B., &amp; Woolgar, S. (1979). <em>Laboratory life</em>. Sage.</li>
-    <li>Malm, A. (2013). The origins of fossil capital: From water to steam in the British cotton industry. <em>Historical Materialism, 21</em>(1), 15–68.</li>
     <li>Microsoft. (2024, May 22). <em>Microsoft and G42 announce $1 billion comprehensive digital ecosystem initiative for Kenya</em>.</li>
     <li>Mongabay. (2023, March). Carbon credits from award-winning Kenyan offset suspended by Verra.</li>
     <li>Mongabay. (2025, May). Kenyan soil carbon project suspended for a second time.</li>
     <li>Morice, C. P., et al. (2021). The HadCRUT5 data set. <em>Journal of Geophysical Research: Atmospheres, 126</em>(3).</li>
-    <li>Nacpil, L. (2024, September 21). Why the Global South is owed $5 trillion in climate reparations. <em>The Friday Times</em>.</li>
-    <li>Ren, S., &amp; Wierman, A. (2024). The uneven distribution of AI’s environmental impacts. <em>Harvard Business Review</em>.</li>
     <li>Republic of Kenya. (2023). <em>Climate Change (Amendment) Act, No. 9 of 2023</em>.</li>
     <li>Survival International. (2023). <em>Blood carbon: How a carbon offset scheme makes millions from Indigenous land in Northern Kenya</em>.</li>
     <li>TechCabal. (2024, October 16). Cleantech startup Octavia raises $5 million to take more CO2 out of the atmosphere and build a storage plant.</li>
     <li>UNDP Climate Promise. (n.d.). <em>Kenya</em>.</li>
     <li>UNDRR. (2023). <em>Horn of Africa floods and drought, 2020–2023: Forensic analysis</em>.</li>
     <li>UNFCCC. (2015). <em>Paris Agreement</em>.</li>
-    <li>Whyte, K. P. (2017). Is it colonial déjà vu? Indigenous peoples and climate injustice. In <em>Humanities for the environment</em>. Routledge.</li>
     <li>World Bank Inspection Panel. (2015). <em>Kenya: Electricity Expansion Project, investigation report</em>.</li>
-    <li>World Economic Forum. (2022, July). Drought in the Horn of Africa.</li>
+    <li>World Economic Forum. (2022, July). Drought is putting millions at risk in the Horn of Africa.</li>
   </ol>
   <h3>Stories that inspired ours</h3>
   <ol class="refs">
