@@ -15,7 +15,6 @@ const PEOPLE = {
   daniel:   { name: "Daniel",   color: "var(--p-daniel)" },
   breanna:  { name: "Breanna",  color: "var(--p-breanna)" },
   hannah:   { name: "Hannah",   color: "var(--p-hannah)" },
-  isabelle: { name: "Isabelle", color: "var(--p-isabelle)" },
   tooba:    { name: "Tooba",    color: "var(--p-tooba)" },
   viena:    { name: "Viena",    color: "var(--p-viena)" },
 };
@@ -134,21 +133,76 @@ const DOCS = [
   },
   {
     id: 2, title: "Texts Home", form: "Text messages", place: "A DAC plant, and home", dates: "2040", unlock: 2040,
-    at: [486, 432], writers: ["isabelle"], style: "The Passing",
+    at: [486, 432], writers: ["daniel"], style: "The Passing",
     readings: [
-      { wk: "Wk 10", ref: "Climate Justice Is Social Justice", how: "The people who did least to cause the crisis do the hardest work of fixing it." },
-      { wk: "Wk 3", ref: "Malm, “The Origins of Fossil Capital”", how: "Owners choose the energy system that gives them control over workers; the DAC plants do the same with permit-tied workers." },
-      { wk: "Wk 10", ref: "Nacpil, “Why the Global South Is Owed $5 Trillion”", how: "Workers from drought-hit Kenya pay for a crisis caused mostly by the Global North." },
+      { wk: "Wk 3", ref: "Malm, “The Origins of Fossil Capital”", how: "Ekal’s work permit is tied to the job: quit and she is sent back. Owners pick the system that gives them control over workers." },
+      { wk: "Wk 10", ref: "Climate Justice Is Social Justice; Nacpil, “Why the Global South Is Owed $5 Trillion”", how: "“Kenya made almost none of it and Kenya is cleaning it up”: the people who did least to cause the crisis do the hardest work of fixing it." },
+      { wk: "Wk 10", ref: "Begert, carbon credits", how: "Every tonne is already sold to buyers abroad, while a Maasai family watches the fans from behind the east fence." },
+      { wk: "Wk 9", ref: "Ren & Wierman, “The Uneven Distribution of AI’s Environmental Impacts”", how: "The plant keeps its power while the workers’ houses go dark, and data centres are planned next door." },
+      { wk: "Wk 11", ref: "Bowen & Hepburn, “Green Growth: An Assessment”", how: "The “partnership”: the company keeps the money, the buyers get to say “net zero,” the workers keep the noise." },
     ],
     course: "Poor people doing the dirty work (Week 10)",
-    lede: "A worker at a DAC plant texts her sister late at night.",
-    body: null,
-    pending: { who: "isabelle", items: [
-      "A text chat between two sisters. Keep the messages short, like a real chat.",
-      "She moved here because of drought and can only stay if she keeps this job.",
-      "The job is loud, hot and tiring, and the money goes to someone else.",
-      "Maybe her sister wants to come too. What does she tell her?",
-    ] },
+    lede: "Ekal, a night-shift worker at Clear Sky’s Plant 7, texts her sister back home in Turkana.",
+    body: `
+      <div class="letter">
+        <p class="date">Plant 7, Olkaria Direct Air Capture Site, Rift Valley, Kenya, 2040</p>
+        <p>A phone chat between Ekal, a night-shift worker at Clear Sky’s Plant 7, and her younger sister Akai, at home in Turkana.</p>
+      </div>
+      <div class="letter">
+        <p class="date">14 March, 2040</p>
+        <p>11:48pm. <b>Ekal:</b> you awake?</p>
+        <p>11:49pm. <b>Akai:</b> always. the goats were loud. how is the new job</p>
+        <p>11:51pm. <b>Ekal:</b> loud. one fan wall is 400 fans and you hear it in your teeth. I clean the filters that catch the CO₂. they stay hot all night</p>
+        <p>11:52pm. <b>Akai:</b> do they pay you well?</p>
+        <p>11:55pm. <b>Ekal:</b> 18,000 shillings a month. housing comes out of it, and the permit fee. I’ll send 6,000 home on Friday</p>
+        <p>11:56pm. <b>Akai:</b> Mama says thank you. Mama says eat.</p>
+      </div>
+      <div class="letter">
+        <p class="date">2 April, 2040</p>
+        <p>1:10am. <b>Akai:</b> the rains failed again. the borehole is dry so we buy water from the truck now. 3 goats died this week</p>
+        <p>1:12am. <b>Ekal:</b> I’m sorry. here the plant gets water every day. big pipes from the lake</p>
+        <p>1:13am. <b>Akai:</b> water for machines?</p>
+        <p>1:14am. <b>Ekal:</b> to cool them. the supervisor says every tonne we pull out is already sold. companies in Europe buy carbon removal credits, and we clean the air for them</p>
+        <p>1:15am. <b>Akai:</b> so they keep their smoke and you clean it</p>
+        <p>1:16am. <b>Ekal:</b> something like that</p>
+      </div>
+      <div class="letter">
+        <p class="date">20 May, 2040</p>
+        <p>12:30am. <b>Akai:</b> I want to come. Lokol’s cousin says Clear Sky is hiring</p>
+        <p>12:34am. <b>Ekal:</b> don’t</p>
+        <p>12:34am. <b>Akai:</b> why? you’re there</p>
+        <p>12:37am. <b>Ekal:</b> my work permit is tied to this job. if I quit I lose the permit and they send me back. a man on my line asked for a day off when his son was sick. the next week his name was gone from the roster</p>
+        <p>12:38am. <b>Akai:</b> but it’s work</p>
+        <p>12:41am. <b>Ekal:</b> it’s work. it’s just not ours. the land isn’t ours either. a Maasai family lives past the east fence. some evenings the grandmother stands at the wire and watches the fans. nobody talks to her</p>
+      </div>
+      <div class="letter">
+        <p class="date">11 July, 2040</p>
+        <p>2:05am. <b>Ekal:</b> the power went out in the workers’ houses again. the fans kept running</p>
+        <p>2:06am. <b>Akai:</b> how</p>
+        <p>2:08am. <b>Ekal:</b> the plant has its own line from the geothermal. now they’re clearing ground next door for computer buildings. data centres. the foreman says the AI companies will buy our credits too</p>
+        <p>2:09am. <b>Akai:</b> computers buying clean air</p>
+        <p>2:10am. <b>Ekal:</b> computers buying the right to say they’re clean</p>
+      </div>
+      <div class="letter">
+        <p class="date">30 September, 2040</p>
+        <p>11:15pm. <b>Akai:</b> the radio said the valley removed more CO₂ than ever this year. they said Kenya is helping the world</p>
+        <p>11:17pm. <b>Ekal:</b> we are. Kenya made almost none of it and Kenya is cleaning it up</p>
+        <p>11:18pm. <b>Akai:</b> is that fair?</p>
+        <p>11:21pm. <b>Ekal:</b> the training video calls it a “partnership.” so I looked up who gets what. the company keeps the money, the buyers get to say “net zero,” and we keep the noise</p>
+        <p>11:22pm. <b>Akai:</b> you sound like Baba</p>
+        <p>11:23pm. <b>Ekal:</b> Baba was right about the rains</p>
+      </div>
+      <div class="letter">
+        <p class="date">24 December, 2040</p>
+        <p>11:58pm. <b>Akai:</b> are you coming home for Christmas</p>
+        <p>11:59pm. <b>Ekal:</b> night shift. the fans don’t stop for Christmas</p>
+        <p>12:00am. <b>Akai:</b> Merry Christmas then</p>
+        <p>12:01am. <b>Ekal:</b> tell Mama I’m eating. tell her the sky here is very clean</p>
+        <p>12:02am. <b>Akai:</b> is it?</p>
+        <p>12:06am. <b>Ekal:</b> it’s the same sky as yours. that’s the whole point. they just pay us to clean it here</p>
+        <p class="by">Written by Daniel</p>
+      </div>`,
+    pending: null,
   },
   {
     id: 3, title: "The Verification Log", form: "An AI system’s log", place: "A DAC plant", dates: "2058", unlock: 2058,

@@ -360,9 +360,8 @@
     },
     team: () => {
       const rows = [
-        ["daniel", "The website, research, and the first letters in Story 1", "done"],
+        ["daniel", "The website, research, the first letters in Story 1, and Story 2 · Texts Home", "done"],
         ["breanna", "Story 1 · Letters from Grandma", ""],
-        ["isabelle", "Story 2 · Texts Home", ""],
         ["tooba", "Story 3 · The Verification Log", ""],
         ["viena", "Story 4 · Notes from the Ice", ""],
         ["hannah", "Story 5 · The Court Case", ""],
