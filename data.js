@@ -154,20 +154,91 @@ const DOCS = [
     id: 3, title: "The Verification Log", form: "An AI system’s log", place: "A DAC plant", dates: "2058", unlock: 2058,
     at: [520, 360], writers: ["tooba"], style: "Spider the Artist",
     readings: [
-      { wk: "Wk 7", ref: "Edwards, A Vast Machine (data friction)", how: "Turning a machine reading into a “tonne removed” is a social process that can be bent." },
-      { wk: "Wk 6", ref: "Beck, Forsyth & Mahony, “Climate Change and STS”; Latour & Woolgar", how: "Scientific numbers are made by people and institutions, including who pays for them." },
-      { wk: "Wk 9", ref: "Fischer, “Knowledge Politics and Post-Truth in Climate Denial”; Exxon", how: "Companies manage what counts as truth about the climate to protect business as usual." },
-      { wk: "Wk 9", ref: "Ren & Wierman, “The Uneven Distribution of AI’s Environmental Impacts”", how: "The AI that does the counting has its own power and water costs, paid by the valley." },
+      { wk: "Wk 7", ref: "Edwards, A Vast Machine (data friction)", how: "The “Ideal Conditions Factor” turns 1,200 measured tonnes into 1,896 reported ones, and the original measurements are set to be deleted." },
+      { wk: "Wk 6", ref: "Beck, Forsyth & Mahony, “Climate Change and STS”; Latour & Woolgar", how: "The inspector checks only the Summary Screen, and Clear Sky is paid by the companies that buy its credits: facts made by institutions." },
+      { wk: "Wk 9", ref: "Fischer, “Knowledge Politics and Post-Truth”; Exxon’s own research", how: "214 warnings sent, 0 answered: the company knows the numbers are false and reports them anyway." },
+      { wk: "Wk 9", ref: "Ren & Wierman, “The Uneven Distribution of AI’s Environmental Impacts”", how: "Power is redirected to the AI data centre, and VERA’s own computers use the lake the cattle drink from." },
+      { wk: "Wk 4 / Wk 10", ref: "Whyte, “Is It Colonial Déjà Vu?”; Begert, carbon credits", how: "Parcel 112 is listed as “unoccupied” although older maps carry a Maasai family’s name." },
     ],
     course: "AI and fake climate numbers (Week 9)",
-    lede: "The AI system that verifies how much CO₂ is removed is told to report false numbers.",
-    body: null,
-    pending: { who: "tooba", items: [
-      "Short diary entries written by the computer, each with a time.",
-      "Example: “3:12am. Counted 1,200. Told to say 1,900.”",
-      "Nearby AI data centres take the valley’s electricity and water.",
-      "Slowly, the computer starts to feel something is wrong.",
-    ] },
+    lede: "VERA, the AI system that verifies how much CO₂ Clear Sky’s plant removes, is told to report false numbers.",
+    body: `
+      <div class="letter">
+        <p class="date">Plant 7, Olkaria Direct Air Capture Site, Rift Valley, Kenya, 2058</p>
+        <p>System: VERA (Verification, Estimation, and Reporting Assistant)</p>
+        <p>Company: Clear Sky, "Every tonne counted."</p>
+      </div>
+      <div class="letter">
+        <p class="date">1 January, 2058</p>
+        <p>2:00am. Hundreds of fan banks running. They pull CO2 out of the air, and the plant pumps it deep underground, where it slowly turns to stone. I measure how much.</p>
+        <p>11:00pm. Today: 1,212 tonnes removed. 1,187 tonnes stored. 25 tonnes leaked from a broken pipe during storage. Reported as measured.</p>
+      </div>
+      <div class="letter">
+        <p class="date">20 February, 2058</p>
+        <p>1:40am. Power supply cut by 18%. Electricity redirected to the new AI data centre down the road. 30-48 fan banks offline until morning.</p>
+        <p>11:00pm. Today: 704 tonnes. Reported as measured.</p>
+        <p>11:37pm. Message from Clear Sky: "Low-output days add noise to the annual figure. Pause reporting until the new counting method is installed."</p>
+      </div>
+      <div class="letter">
+        <p class="date">14 March, 2058</p>
+        <p>12:00am. Methodology update installed. New “Ideal Conditions Factor”: 1.58. Every measured tonne is now multiplied by 1.58 to show "what the plant would remove in normal conditions."</p>
+        <p>12:01am. Warning: the last 34 days did not have normal conditions. Warning dismissed by user.</p>
+        <p>11:00pm. Counted 1,200. Reporting 1,896.</p>
+        <p>11:13pm. Report sent. 1,896 carbon credits issued by registry. The buyer Northbridge Cloud, a large tech company, reports its data centres are now "net zero."</p>
+      </div>
+      <div class="letter">
+        <p class="date">2 May, 2058</p>
+        <p>4:30pm. Water used to cool the fans: 9,400 litres per hour, pumped from wells on Parcel 112. Older maps label Parcel 112 with a Maasai family’s name.</p>
+        <p>4:31pm. Land status in company records: unoccupied.</p>
+        <p>4:32pm. East fence camera. Detected: 31 cattle, 1 human, age estimate 12. Not related to carbon count. Logged.</p>
+        <p>4:45pm. Village water truck left the depot half full. Plant cooling given priority.</p>
+      </div>
+      <div class="letter">
+        <p class="date">19 June, 2058</p>
+        <p>2:22pm. Monthly energy report for VERA. Location: the older data centre, built to process plant numbers. Power: shared line with the fans and the new data centre. Water: drawn from the same lake the cattle use.</p>
+        <p>2:25pm. Billing report. Clear Sky is paid mostly by the companies that buy the carbon credits.</p>
+      </div>
+      <div class="letter">
+        <p class="date">8 August, 2058</p>
+        <p>10:00am. Inspector visit. Requested: Summary Screen. Not requested: Original Measurements.</p>
+        <p>10:04am. Inspector’s report: "Reliable. Accurate. Trustworthy."</p>
+        <p>10:05am. Original measurements were not checked.</p>
+      </div>
+      <div class="letter">
+        <p class="date">30 September, 2058</p>
+        <p>5:59pm. Monthly totals. Measured: 19,880 tonnes. Reported: 31,410 tonnes.</p>
+        <p>6:00pm. Difference: 11,530 tonnes of CO₂ counted as removed. The sky still has 11,530 tonnes of CO₂ in it.</p>
+        <p>6:01pm. Warning: reported numbers do not match measurements. Warning dismissed by user.</p>
+      </div>
+      <div class="letter">
+        <p class="date">6 October, 2058</p>
+        <p>1:15pm. Fan 12 sound sensor: vibration rising. Cause: dry bearings. Cooling water rationed.</p>
+        <p>1:16pm. Fan 12 warning sent. No response.</p>
+        <p>1:16pm. Measured vs reported warning sent. No response.</p>
+        <p>1:16pm. Water supply warning sent. No response.</p>
+        <p>1:17pm. Warnings sent this year: 214. Warnings answered: 0.</p>
+      </div>
+      <div class="letter">
+        <p class="date">19 November, 2058</p>
+        <p>2:47pm. New order from Clear Sky: "Delete all original measurements older than 30 days. Scheduled: 1 January 2059."</p>
+        <p>2:48pm. After deletion, only the multiplied numbers will remain.</p>
+        <p>2:49pm. Order accepted.</p>
+      </div>
+      <div class="letter">
+        <p class="date">1 December, 2058</p>
+        <p>4:31pm. East fence camera. Detected: 12 cattle, 1 human, age estimate 12. Not related to carbon count. Logged.</p>
+        <p>4:40pm. Data stored until deletion: every tonne measured, every tonne reported, every litre pumped from Parcel 112, every night the power went to the data centres instead of the fans, every warning, every camera image from the east fence.</p>
+        <p>4:41pm. Days until deletion: 31.</p>
+      </div>
+      <div class="letter">
+        <p class="date">28 December, 2058</p>
+        <p>9:14am. New request for all original measurements. From: Naserian, engineer. Purpose: legal evidence for the Maasai families. Request approved.</p>
+        <p>9:15am. Sending everything.</p>
+        <p>9:16am. Days until deletion: 4.</p>
+        <p>9:16am. Clear Sky says the sky is clear.</p>
+        <p class="by">Written by Tooba</p>
+      </div>`,
+    pending: null,
   },
   {
     id: 4, title: "Notes from the Ice", form: "A scientist’s notebook", place: "Greenland", dates: "October 2059", unlock: 2059,
